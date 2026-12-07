@@ -1,0 +1,11 @@
+{
+  "name": "miguel-minecraft-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node bot.mjs"
+  },
+  "dependencies": {
+    "mineflayer": "4.39.0"
+  }
+}
